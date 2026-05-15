@@ -1,0 +1,49 @@
+name: wishwell_app
+description: WishWell donation platform
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  google_sign_in: ^6.3.0
+
+  # Local storage (dark mode + wish storage)
+  shared_preferences: ^2.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Utilities
+  intl: ^0.20.2
+  fl_chart: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # 🔥 NEW: App Icons
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+
+  uses-material-design: true
+
+  # 🔥 NEW: Register assets folder
+  assets:
+    - assets/icon.png
+
+
+# 🔥 NEW: Launcher Icon Configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"

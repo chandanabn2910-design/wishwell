@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "36965603433",
+    "project_id": "battle-5aa57",
+    "storage_bucket": "battle-5aa57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36965603433:android:f2aa611c11f7559fbb2af8",
+        "android_client_info": {
+          "package_name": "com.example.wishwell_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQQz_vD-6WcOn0DjkEwkRN66bfujuMIlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36965603433:android:fa6af2998478eba3bb2af8",
+        "android_client_info": {
+          "package_name": "com.example.wishwell_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQQz_vD-6WcOn0DjkEwkRN66bfujuMIlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
